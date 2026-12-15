@@ -50,7 +50,6 @@
 | 2023 | 🥇 **1st Prize**, CICC Science & Technology Progress Award |
 | 2023 | 🥉 **3rd Prize**, Jiangsu Communication Society Science & Technology Award |
 | 2023 | 📜 **F5000 Top Paper**, China Association for Science and Technology |
-| — | 🏅 **7× Best Paper Awards** (CSPS'18/'19, ICEICT'19, MOBIMEDIA'20, FAIML'24, NGDN'24, AIVRV'24) |
 
 <br/>
 
