@@ -45,7 +45,7 @@
 
 | Year | Award |
 |:----:|:------|
-| 2021–2025 | 🌍 **World's Top 2% Scientists** — Stanford / Elsevier (Single-Year Impact) |
+| 2021–2026 | 🌍 **World's Top 2% Scientists** — Stanford / Elsevier (Single-Year Impact) |
 | 2025 | 🎖️ **Huali Talent Program – Top Talent**, NJUPT |
 | 2023 | 🥇 **1st Prize**, CICC Science & Technology Progress Award |
 | 2023 | 🥉 **3rd Prize**, Jiangsu Communication Society Science & Technology Award |
