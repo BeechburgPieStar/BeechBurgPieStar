@@ -1,72 +1,30 @@
-<!-- ======================= HEADER BANNER ======================= -->
-<div align="center">
+# Yu Wang
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:12c2e9,50:c471ed,100:f64f59&height=200&section=header&text=Yu%20Wang%20%7C%20王禹&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Professor%20%40%20NJUPT%20%C2%B7%20Physical%20Layer%20Security%20%C2%B7%20Ubiquitous%20Sensing&descSize=16&descAlignY=60&animation=fadeIn" />
+Professor and Ph.D. Advisor at the School of Telecommunications and Information Engineering, Nanjing University of Posts and Telecommunications (NJUPT).
 
-<!-- Typing animation -->
-<a href="https://scholar.google.com/citations?user=93Ik4qoAAAAJ&hl=zh-CN">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6E5DF5&center=true&vCenter=true&width=650&lines=Professor+%40+NJUPT+%7C+Ph.D.+Advisor;Wireless+Sensing+%26+Security;100%2B+Papers+%C2%B7+6+ESI+Highly+Cited+%C2%B7+7000%2B+Citations;Recruiting+Master's+students+%26+interns+%F0%9F%9A%80" alt="Typing SVG" />
-</a>
+[Google Scholar](https://scholar.google.com/citations?user=93Ik4qoAAAAJ&hl=en) · [NJUPT Homepage](https://yjs.njupt.edu.cn/dsgl/nocontrol/college/dsfcxq.htm?dsJbxxId=d3006b1b1ea24d02b1f34f29a63ec841) · [Scholat](https://www.scholat.com/rain1996) · [Open-Source Code](https://github.com/BeechburgPieStar/Open-Source-Code-Lists)
 
-<!-- Badges -->
-<p>
-  <img src="https://komarev.com/ghpvc/?username=BeechburgPieStar&label=Profile%20views&color=6E5DF5&style=flat" alt="views" />
-  <a href="https://scholar.google.com/citations?user=93Ik4qoAAAAJ&hl=zh-CN"><img src="https://img.shields.io/badge/Google%20Scholar-7000%2B%20citations-4285F4?style=flat&logo=googlescholar&logoColor=white" /></a>
-  <a href="https://www.scholat.com/rain1996"><img src="https://img.shields.io/badge/Scholat-Profile-00A98F?style=flat&logo=academia&logoColor=white" /></a>
-  <img src="https://img.shields.io/badge/ESI-6%20Highly%20Cited-e74c3c?style=flat" />
-</p>
+## Research Interests
 
-</div>
+My research focuses on **Physical Layer Security** and **Ubiquitous Sensing**, with particular interests in:
 
----
+- **RF Fingerprinting**: Cross-domain generalization, open-set recognition, and device authentication.
+- **Intelligent Signal Processing**: Automatic modulation classification and radio signal analysis.
+- **Wireless Sensing**: Wi-Fi-based human activity recognition and indoor localization.
+- **AI for Wireless Communications**: Data-driven modeling and optimization of wireless systems.
 
-## 👨‍🏫 About Me
+## Recent News
 
-🎓 **Yu Wang (王禹)** — *Professor & Ph.D. Advisor* at **Nanjing University of Posts and Telecommunications (NJUPT)**, School of Telecommunications & Information Engineering.
+- **Dec 2026** | *Guided Frequency Augmentation for Cross-Scene Hyperspectral Image Classification* accepted by **IEEE GRSL**.
+- **Oct 2026** | *SpectralX: A Unified Spectral-Aware Architecture for Radio Signal Analysis* accepted by **IEEE CL**.
+- **Sep 2026** | *Harnessing Second-Order Statistics for Cross-Scenario Over-the-Air Modulation Classification* accepted by **IEEE WCL**.
 
-- 🔬 **Research:** Physical Layer Security (物理层安全) · Ubiquitous Sensing (泛在感知)
+## Open Source
 
-<br/>
+The code accompanying our research papers is available in the [Open-Source Code Repository](https://github.com/BeechburgPieStar/Open-Source-Code-Lists).
 
-<!-- ======================= NEWS SECTION ======================= -->
-## 📰 News · 最新动态
+## Join Us
 
-- 🎉 **[2026.12]** New paper accepted in **IEEE GRSL** — *Guided Frequency Augmentation for Cross-Scene Hyperspectral Image Classification*
-- 🎉 **[2026.10]** New paper accepted in **IEEE CL** — *SpectralX: A Unified Spectral-Aware Architecture for Radio Signal Analysis*
-- 🎉 **[2026.09]** New paper accepted in **IEEE WCL** — *Harnessing Second-Order Statistics for Cross-Scenario Over-the-Air Modulation Classification*
+I welcome motivated master's students and undergraduate interns interested in wireless communications, signal processing, and artificial intelligence. Research collaborations are also welcome.
 
-<br/>
-
-## 🌐 Links
-
-<div align="center">
-
-[![Code Repository](https://img.shields.io/badge/Code%20Lists-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/BeechburgPieStar/Open-Source-Code-Lists)
-[![Google Scholar](https://img.shields.io/badge/Google%20Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=93Ik4qoAAAAJ&hl=zh-CN)
-[![NJUPT](https://img.shields.io/badge/NJUPT%20Homepage-C8102E?style=for-the-badge&logo=googleclassroom&logoColor=white)](https://yjs.njupt.edu.cn/dsgl/nocontrol/college/dsfcxq.htm?dsJbxxId=d3006b1b1ea24d02b1f34f29a63ec841)
-[![Scholat](https://img.shields.io/badge/Scholat-00A98F?style=for-the-badge&logo=academia&logoColor=white)](https://www.scholat.com/rain1996)
-
-</div>
-
-<br/>
-
-
-<!-- ======================= RECRUITMENT ======================= -->
-## 📢 Recruitment · 招生招聘
-
-> 🎓 We are recruiting **Master's students** & **Undergraduate interns** who are curious, passionate, and motivated to explore cutting-edge topics in **wireless sensing & security**.
->
-> 欢迎对 **无线感知**、**物理层安全**、**智能信号处理** 感兴趣的同学加入课题组！
-
-- ✨ Flexible mentorship / 弹性指导
-- ✨ Open & supportive research culture / 开放包容的科研氛围
-- ✨ Long-term growth opportunities / 长期发展机会
-
-📬 **Contact:** `yuwang [AT] njupt [DOT] edu [DOT] cn`
-
-<br/>
-
-<div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:f64f59,50:c471ed,100:12c2e9&height=120&section=footer" />
-  <sub>Thanks for visiting! ⭐ Feel free to reach out for collaboration.</sub>
-</div>
+**Email:** yuwang [at] njupt [dot] edu [dot] cn
