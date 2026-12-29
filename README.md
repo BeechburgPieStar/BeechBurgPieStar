@@ -1,6 +1,3 @@
-可以，保留原来的渐变波浪横幅、动态打字效果、彩色徽章和底部装饰，去掉论文数量、引用次数等指标，重点展示研究方向、近期工作和开源代码。
-
-```markdown
 <!-- ======================= HEADER ======================= -->
 <div align="center">
 
@@ -13,7 +10,6 @@
 <p>
   <img src="https://komarev.com/ghpvc/?username=BeechburgPieStar&label=Profile%20Views&color=6E5DF5&style=flat" alt="Profile Views" />
   <a href="https://scholar.google.com/citations?user=93Ik4qoAAAAJ&hl=en"><img src="https://img.shields.io/badge/Google%20Scholar-4285F4?style=flat&logo=googlescholar&logoColor=white" /></a>
-  <a href="https://www.scholat.com/rain1996"><img src="https://img.shields.io/badge/Scholat-00A98F?style=flat&logo=academia&logoColor=white" /></a>
   <a href="https://yjs.njupt.edu.cn/dsgl/nocontrol/college/dsfcxq.htm?dsJbxxId=d3006b1b1ea24d02b1f34f29a63ec841"><img src="https://img.shields.io/badge/NJUPT-C8102E?style=flat&logo=googleclassroom&logoColor=white" /></a>
 </p>
 
