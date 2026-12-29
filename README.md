@@ -25,9 +25,6 @@
 🎓 **Yu Wang (王禹)** — *Professor & Ph.D. Advisor* at **Nanjing University of Posts and Telecommunications (NJUPT)**, School of Telecommunications & Information Engineering.
 
 - 🔬 **Research:** Physical Layer Security (物理层安全) · Ubiquitous Sensing (泛在感知)
-- 📚 **Publications:** 100+ SCI/EI papers (20+ as 1st / corresponding author) in *IEEE COMST, JSAC, TWC, TIFS, TGRS, Information Fusion, IoT-J* …
-- 🌟 **Impact:** 6 ESI Highly Cited Papers · 7,000+ Google Scholar citations
-- 🌍 **World's Top 2% Scientists** (Stanford / Elsevier), 2021–2026
 
 <br/>
 
@@ -37,41 +34,6 @@
 - 🎉 **[2026.12]** New paper accepted in **IEEE GRSL** — *Guided Frequency Augmentation for Cross-Scene Hyperspectral Image Classification*
 - 🎉 **[2026.10]** New paper accepted in **IEEE CL** — *SpectralX: A Unified Spectral-Aware Architecture for Radio Signal Analysis*
 - 🎉 **[2026.09]** New paper accepted in **IEEE WCL** — *Harnessing Second-Order Statistics for Cross-Scenario Over-the-Air Modulation Classification*
-
-<br/>
-
-<!-- ======================= HONORS ======================= -->
-## 🏆 Honors & Awards
-
-| Year | Award |
-|:----:|:------|
-| 2021–2026 | 🌍 **World's Top 2% Scientists** — Stanford / Elsevier (Single-Year Impact) |
-| 2025 | 🎖️ **Huali Talent Program – Top Talent**, NJUPT |
-| 2023 | 🥇 **1st Prize**, CICC Science & Technology Progress Award |
-| 2023 | 🥉 **3rd Prize**, Jiangsu Communication Society Science & Technology Award |
-| 2023 | 📜 **F5000 Top Paper**, China Association for Science and Technology |
-
-<br/>
-
-<!-- ======================= GRANTS ======================= -->
-## 💼 Grants & Projects
-
-| Period | Project | Role |
-|:------:|:--------|:----:|
-| 2026–2029 | **NSFC General Fund** (62571257) — Beam-Domain RF Fingerprinting | 🟢 **PI** |
-| 2025–2027 | **NSFC Young Scientists Fund** (62401281) — Robust SEI via Information Bottleneck | 🟢 **PI** |
-| 2024–2027 | **Jiangsu NSF Youth Fund** (BK20240619) — RF Fingerprinting Methods | 🟢 **PI** |
-
-<br/>
-
-<!-- ======================= ACADEMIC SERVICES ======================= -->
-## 📝 Academic Services
-
-**Editorial Board** — Youth Editor: *Journal of NUDT, Radio Communications Technology, Journal of Nantong University, Journal of Information and Intelligence*
-
-**Conference Roles** — TPC / Workshop Chair: *IEEE ICCT 2023, EAI ADHIP 2023/2024, MOBIMEDIA 2025, RICAI 2024, ICASIS 2025* …
-
-**Reviewer** — *IEEE TIFS, TMC, TCOM, TWC, TCCN, IoT-J, TVT, WCL, CL, SPL, China Communications* …
 
 <br/>
 
