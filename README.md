@@ -2,7 +2,7 @@
 
 Professor and Ph.D. Advisor at the School of Telecommunications and Information Engineering, **Nanjing University of Posts and Telecommunications (NJUPT)**.
 
-[Homepage](https://yjs.njupt.edu.cn/dsgl/nocontrol/college/dsfcxq.htm?dsJbxxId=d3006b1b1ea24d02b1f34f29a63ec841) · [Scholat](https://www.scholat.com/rain1996) · [Open-Source Code](https://github.com/BeechburgPieStar/Open-Source-Code-Lists)
+[Homepage](https://yjs.njupt.edu.cn/dsgl/nocontrol/college/dsfcxq.htm?dsJbxxId=d3006b1b1ea24d02b1f34f29a63ec841) · [Open-Source Code](https://github.com/BeechburgPieStar/Open-Source-Code-Lists)
 
 ## Research
 
