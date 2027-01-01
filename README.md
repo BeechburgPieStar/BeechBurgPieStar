@@ -15,7 +15,7 @@ My research focuses on **Physical Layer Security** and **Ubiquitous Sensing**, w
 
 ## Recent News
 
-  **Dec 2026** · Overcoming Data Scarcity in Radio Frequency Fingerprint Identification via Category-Dispersive Latent Diffusion | **IEEE IoTJ**
+- **Dec 2026** · Overcoming Data Scarcity in Radio Frequency Fingerprint Identification via Category-Dispersive Latent Diffusion | **IEEE IoTJ**
 - **Dec 2026** · Guided Frequency Augmentation for Cross-Scene Hyperspectral Image Classification | **IEEE GRSL**
 - **Oct 2026** · SpectralX: A Unified Spectral-Aware Architecture for Radio Signal Analysis | **IEEE CL**
 - **Sep 2026** · Harnessing Second-Order Statistics for Cross-Scenario Over-the-Air Modulation Classification | **IEEE WCL**
