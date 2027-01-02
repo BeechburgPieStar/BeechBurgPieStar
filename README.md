@@ -18,11 +18,20 @@ My research focuses on **Physical Layer Security** and **Ubiquitous Sensing**, w
 - **Dec 2026** · Overcoming Data Scarcity in Radio Frequency Fingerprint Identification via Category-Dispersive Latent Diffusion | **IEEE IoTJ**
 - **Dec 2026** · Guided Frequency Augmentation for Cross-Scene Hyperspectral Image Classification | **IEEE GRSL**
 - **Oct 2026** · SpectralX: A Unified Spectral-Aware Architecture for Radio Signal Analysis | **IEEE CL**
-- **Sep 2026** · Harnessing Second-Order Statistics for Cross-Scenario Over-the-Air Modulation Classification | **IEEE WCL**
 
 ## Open Source
 
 Code accompanying our research papers is available in the [Open-Source Code Repository](https://github.com/BeechburgPieStar/Open-Source-Code-Lists).
+
+## Corrections to Papers and Code
+
+I recently used Astra to review my published papers. Below is a record of the errors identified, along with previous corrections.
+
+- **Data-Driven Deep Learning for Automatic Modulation Recognition in Cognitive Radios** (*IEEE TVT*)  
+  Missing power normalization during constellation generation led to an overestimation of classification accuracy at low SNRs in Fig. 6. [Details and Code](https://github.com/BeechburgPieStar/Data-Driven-AMR)
+
+- **Regularized Multi-Label Learning Empowered Joint Activity Recognition and Indoor Localization With CSI Fingerprints** (*IEEE TWC*)  
+  The use of different profiling scripts led to inconsistent MAC counts for several models in Table II. An apparent error in exporting the raw data also led to an incorrect calculation of the CNN baseline's average localization error in Fig. 5. Both corrections are available in the repository. [Updated Results](https://github.com/BeechburgPieStar/JARIL)
 
 ## Join Us
 
