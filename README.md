@@ -19,11 +19,9 @@ My research focuses on **Physical Layer Security** and **Ubiquitous Sensing**, w
 - **Dec 2026** · Guided Frequency Augmentation for Cross-Scene Hyperspectral Image Classification | **IEEE GRSL**
 - **Oct 2026** · SpectralX: A Unified Spectral-Aware Architecture for Radio Signal Analysis | **IEEE CL**
 
-## Open Source
+## Open Source and Corrections to Papers and Code
 
 Code accompanying our research papers is available in the [Open-Source Code Repository](https://github.com/BeechburgPieStar/Open-Source-Code-Lists).
-
-## Corrections to Papers and Code
 
 I recently used Astra to review my published papers. Below is a record of the errors identified, along with previous corrections.
 
