@@ -15,9 +15,9 @@ My research focuses on **Physical Layer Security** and **Ubiquitous Sensing**, w
 
 ## Recent News
 
-- **Dec 2026** · Overcoming Data Scarcity in Radio Frequency Fingerprint Identification via Category-Dispersive Latent Diffusion | **IEEE IoTJ**
-- **Dec 2026** · Guided Frequency Augmentation for Cross-Scene Hyperspectral Image Classification | **IEEE GRSL**
-- **Oct 2026** · SpectralX: A Unified Spectral-Aware Architecture for Radio Signal Analysis | **IEEE CL**
+- **Dec 2026** · Overcoming Data Scarcity in Radio Frequency Fingerprint Identification via Category-Dispersive Latent Diffusion | **IEEE IoTJ** | [Code](https://github.com/lgblgb/CDLDM-T-FS-RFFI)
+- **Dec 2026** · Guided Frequency Augmentation for Cross-Scene Hyperspectral Image Classification | **IEEE GRSL** | [Code](https://github.com/BeechburgPieStar/GFANet-HSI)
+- **Oct 2026** · SpectralX: A Unified Spectral-Aware Architecture for Radio Signal Analysis | **IEEE CL** | [Code](https://github.com/BeechburgPieStar/SpectralX)
 
 ## Open Source and Corrections to Papers and Code
 
